@@ -36,19 +36,23 @@
 
 # API Calls
 
-## Post Trip
-post /api/v1/trip/<id>
+## New Trip
 
-## Trip 
-origin: 
-approved: boolean
-request_url:
-origin (Approvable):
-destination (Approvable):
-itineraries(Approvable):
+```post /api/v1/trip```
 
-Get:
-Trip_Id
-Itinerary_Id
+### Request 
+Post a hash with all trip information that is known.  E.g., Itineraries, Approved, Origin, Destination etc.
+
+### Response
+
+Ids of all the relevant parts. e.g., 
+
+{trip: 3, itineraries[7,8,9]}
+
+## Update Trip
+
+```post /api/v1/trip/<id>```
+
+
 
 
