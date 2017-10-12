@@ -8,6 +8,8 @@
 
 **set_name** _string_ name of the set to which this Trip belongs.
 
+**row_number** _integer_ row number of the trip
+
 **origin** _Place_
 
 **destination** _Place_
