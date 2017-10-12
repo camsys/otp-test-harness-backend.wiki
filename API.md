@@ -60,7 +60,7 @@ Ids of all the relevant parts. e.g.,
 
 ## Get Trip
 
-```post /api/v1/trip/<id>```
+```get /api/v1/trip/<id>```
 
 
 
