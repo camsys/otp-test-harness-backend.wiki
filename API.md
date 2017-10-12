@@ -4,13 +4,13 @@
 
 **id** _integer_
 
+**approved** _boolean_, has this entire trip been approved? True/False/Null
+
 **set_name** _string_ name of the set to which this Trip belongs.
 
 **origin** _Place_
 
 **destination** _Place_
-
-**approved** _boolean_, has this entire trip been approved? True/False/Null
 
 **request_url** _string_ url sent to OTP.
 
@@ -18,13 +18,14 @@
 
 ## Place
 
+**approved** _boolean_ has this place been approved? True/False/Null
+
 **lat** _decimal_
 
 **lng** _decimal_
 
 **description** _string_
 
-**approved** _boolean_ has this place been approved? True/False/Null
 
 ## Itinerary
 
