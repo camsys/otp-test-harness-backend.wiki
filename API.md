@@ -2,37 +2,37 @@
 
 ## Trip
 
-**id** <integer>
+**id** _integer_
 
-**set_name** <string> name of the set to which this Trip belongs.
+**set_name** _string_ name of the set to which this Trip belongs.
 
-**origin** <Place>
+**origin** _Place_
 
-**destination** <Place>
+**destination** _Place_
 
-**approved** <boolean>, has this entire trip been approved? True/False/Null
+**approved** _boolean_, has this entire trip been approved? True/False/Null
 
-**request_url** <string> url sent to OTP.
+**request_url** _string_ url sent to OTP.
 
-**itineraries** <[Itinerary]> an array of itinerary objects.
+**itineraries** _[Itinerary]_ an array of itinerary objects.
 
 ## Place
 
-**lat**, <decimal>
+**lat** _decimal_
 
-**lng**, <decimal>
+**lng** _decimal_
 
-**description**, <string>
+**description** _string_
 
-**approved**, <boolean> has this place been approved? True/False/Null
+**approved** _boolean_ has this place been approved? True/False/Null
 
 ## Itinerary
 
 **id**
 
-**approved**, <boolean> has this itinerary been approved? True/False/Null
+**approved** _boolean_ has this itinerary been approved? True/False/Null
 
-**raw**, <text> Raw response from OTP
+**raw** _text_ Raw response from OTP
 
 # API Calls
 
