@@ -56,6 +56,10 @@ Ids of all the relevant parts. e.g.,
 
 ```post /api/v1/trip/<id>```
 
+## Get Trip
+
+```post /api/v1/trip/<id>```
+
 
 
 
