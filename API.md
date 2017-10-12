@@ -28,6 +28,8 @@
 
 **description** _string_
 
+**google_place_id** _string_
+
 
 ## Itinerary
 
